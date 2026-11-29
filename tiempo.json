@@ -1,15 +1,15 @@
 {
- "fecha": "2026-11-25",
+ "fecha": "2026-11-29",
  "tanda": "tarde",
- "sinCole": false,
- "generado": "2026-11-25T16:00:55.514Z",
- "resumen": "La tarde estará fresca y sin lluvia en Barcelona, con cielos despejados y viento moderado que aumentará la sensación de frío a medida que anochezca.",
+ "sinCole": true,
+ "generado": "2026-11-29T16:58:04.288Z",
+ "resumen": "Será un día tranquilo sin lluvia, con temperaturas suaves por la tarde que irán descendiendo al anochecer y viento muy flojo.",
  "ropa": [
-  "Chaqueta cortavientos",
-  "Sudadera con capucha",
   "Camiseta de manga larga",
+  "Sudadera",
+  "Chaqueta",
   "Pantalón largo",
   "Zapatillas cerradas"
  ],
- "consejo": "Al ir a buscarle a las 17:00 notaréis que el viento hace descender la sensación térmica, así que ponle un buen cortavientos para estar en el parque."
+ "consejo": "Aprovechad la tarde para jugar en el parque, pero llevad una chaqueta a mano para cuando empiece a anochecer y baje la temperatura."
 }
