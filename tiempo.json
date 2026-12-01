@@ -1,15 +1,15 @@
 {
- "fecha": "2026-11-29",
- "tanda": "tarde",
- "sinCole": true,
- "generado": "2026-11-29T16:58:04.288Z",
- "resumen": "Será un día tranquilo sin lluvia, con temperaturas suaves por la tarde que irán descendiendo al anochecer y viento muy flojo.",
+ "fecha": "2026-12-01",
+ "tanda": "manana",
+ "sinCole": false,
+ "generado": "2026-12-01T06:06:11.876Z",
+ "resumen": "Hoy será un día parcialmente nublado y fresco, con temperaturas entre 7.4°C y 14.7°C y sin lluvia durante la jornada escolar.",
  "ropa": [
-  "Camiseta de manga larga",
+  "Abrigo",
   "Sudadera",
-  "Chaqueta",
+  "Camiseta de manga larga",
   "Pantalón largo",
   "Zapatillas cerradas"
  ],
- "consejo": "Aprovechad la tarde para jugar en el parque, pero llevad una chaqueta a mano para cuando empiece a anochecer y baje la temperatura."
+ "consejo": "Como a primera hora la sensación térmica ronda los 6°C y por la tarde subirá bastante, lo ideal es vestirlo por capas para ir quitándole ropa."
 }
