@@ -1,16 +1,16 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-15",
  "tanda": "manana",
  "sinCole": false,
- "generado": "2026-12-09T07:08:04.214Z",
- "resumen": "Día fresco sin probabilidad de lluvia y con intervalos de nubes, marcado por una mañana fría con sensación de cuatro grados y una tarde más agradable.",
+ "generado": "2026-12-15T05:38:36.989Z",
+ "resumen": "Hoy será un día despejado y sin lluvia, con una mañana bastante fría de viento suave que dará paso a una tarde mucho más agradable.",
  "ropa": [
-  "Abrigo de invierno",
-  "Sudadera o jersey",
+  "Abrigo",
+  "Sudadera",
   "Camiseta de manga larga",
   "Pantalón largo",
-  "Braga de cuello",
-  "Zapatillas cerradas"
+  "Zapatillas cerradas",
+  "Gorro"
  ],
- "consejo": "A primera hora se nota bastante frío por las rachas de viento, así que conviene vestirlo a capas para poder abrirle o quitarle el abrigo a la salida del cole."
+ "consejo": "A primera hora la sensación térmica rondará los 4 °C, por lo que conviene vestirlo por capas para que a la salida por la tarde pueda ir más ligero."
 }
