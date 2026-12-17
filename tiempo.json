@@ -1,16 +1,15 @@
 {
- "fecha": "2026-12-15",
- "tanda": "manana",
+ "fecha": "2026-12-17",
+ "tanda": "tarde",
  "sinCole": false,
- "generado": "2026-12-15T05:38:36.989Z",
- "resumen": "Hoy será un día despejado y sin lluvia, con una mañana bastante fría de viento suave que dará paso a una tarde mucho más agradable.",
+ "generado": "2026-12-17T15:47:56.282Z",
+ "resumen": "La tarde estará muy lluviosa con un 100% de probabilidad de precipitación, temperaturas suaves entorno a los 12°C y rachas de viento que superarán los 40 km/h.",
  "ropa": [
-  "Abrigo",
-  "Sudadera",
-  "Camiseta de manga larga",
-  "Pantalón largo",
-  "Zapatillas cerradas",
-  "Gorro"
+  "Chubasquero con capucha",
+  "Botas de agua",
+  "Paraguas",
+  "Pantalón impermeable",
+  "Sudadera"
  ],
- "consejo": "A primera hora la sensación térmica rondará los 4 °C, por lo que conviene vestirlo por capas para que a la salida por la tarde pueda ir más ligero."
+ "consejo": "A la salida del cole lloverá con intensidad y habrá viento fuerte, por lo que es imprescindible una buena capucha cortavientos e ir directos a casa en lugar de ir al parque."
 }
