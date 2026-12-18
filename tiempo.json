@@ -1,15 +1,15 @@
 {
- "fecha": "2026-12-17",
- "tanda": "tarde",
+ "fecha": "2026-12-18",
+ "tanda": "manana",
  "sinCole": false,
- "generado": "2026-12-17T15:47:56.282Z",
- "resumen": "La tarde estará muy lluviosa con un 100% de probabilidad de precipitación, temperaturas suaves entorno a los 12°C y rachas de viento que superarán los 40 km/h.",
+ "generado": "2026-12-18T05:07:32.542Z",
+ "resumen": "Será un día de frío a primera hora y ambiente más templado por la tarde, con cielos despejados salvo algún posible chubasco a mediodía y rachas moderadas de viento.",
  "ropa": [
-  "Chubasquero con capucha",
-  "Botas de agua",
-  "Paraguas",
-  "Pantalón impermeable",
-  "Sudadera"
+  "Abrigo con capucha",
+  "Sudadera",
+  "Camiseta de manga larga",
+  "Pantalones largos",
+  "Zapatillas cerradas"
  ],
- "consejo": "A la salida del cole lloverá con intensidad y habrá viento fuerte, por lo que es imprescindible una buena capucha cortavientos e ir directos a casa en lugar de ir al parque."
+ "consejo": "Vístelo por capas porque por la mañana sentirá bastante frío al salir de casa, pero a la salida del cole la temperatura será más suave y le sobrará abrigo."
 }
