@@ -1,15 +1,16 @@
 {
  "fecha": "2026-12-19",
- "tanda": "manana",
+ "tanda": "tarde",
  "sinCole": true,
- "generado": "2026-12-19T05:44:15.702Z",
- "resumen": "El día será agradable y soleado durante la mañana, pero a partir de media tarde aumentará el viento y habrá probabilidad de chubascos.",
+ "generado": "2026-12-19T16:59:10.095Z",
+ "resumen": "Tarde nublada y ventosa que irá refrescando, con rachas de viento fuertes y probabilidad alta de lluvia al anochecer.",
  "ropa": [
-  "Camiseta de manga larga",
-  "Sudadera fina",
   "Chaqueta cortavientos con capucha",
+  "Sudadera",
+  "Camiseta de manga larga",
   "Pantalón largo",
-  "Zapatillas cerradas"
+  "Zapatillas cerradas",
+  "Paraguas"
  ],
- "consejo": "Aprovechad el parque por la mañana vistiendo al peque por capas, y llevad una chaqueta cortavientos por la tarde porque bajará la sensación térmica y pueden caer algunas gotas."
+ "consejo": "Aprovechad para jugar en el parque a primera hora de la tarde y volved a casa antes de las siete para evitar el viento fuerte y la lluvia."
 }
