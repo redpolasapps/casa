@@ -1,15 +1,15 @@
 {
- "fecha": "2026-12-18",
- "tanda": "tarde",
- "sinCole": false,
- "generado": "2026-12-18T16:58:31.170Z",
- "resumen": "La tarde estará despejada y sin riesgo de lluvia, aunque las temperaturas irán bajando progresivamente con una sensación térmica fría al anochecer y viento suave.",
+ "fecha": "2026-12-19",
+ "tanda": "manana",
+ "sinCole": true,
+ "generado": "2026-12-19T05:44:15.702Z",
+ "resumen": "El día será agradable y soleado durante la mañana, pero a partir de media tarde aumentará el viento y habrá probabilidad de chubascos.",
  "ropa": [
-  "Abrigo",
-  "Sudadera",
+  "Camiseta de manga larga",
+  "Sudadera fina",
+  "Chaqueta cortavientos con capucha",
   "Pantalón largo",
-  "Zapatillas cerradas",
-  "Gorro"
+  "Zapatillas cerradas"
  ],
- "consejo": "Ya no se necesita paraguas para salir del cole, pero abrígale bien si vais al parque porque refrescará bastante en cuanto se ponga el sol."
+ "consejo": "Aprovechad el parque por la mañana vistiendo al peque por capas, y llevad una chaqueta cortavientos por la tarde porque bajará la sensación térmica y pueden caer algunas gotas."
 }
