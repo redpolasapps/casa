@@ -1,16 +1,15 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-22",
  "tanda": "tarde",
  "sinCole": true,
- "generado": "2026-12-19T16:59:10.095Z",
- "resumen": "Tarde nublada y ventosa que irá refrescando, con rachas de viento fuertes y probabilidad alta de lluvia al anochecer.",
+ "generado": "2026-12-22T15:49:14.495Z",
+ "resumen": "La tarde se mantendrá sin lluvia y despejada, pero a partir de las cinco las temperaturas bajarán bruscamente y soplara un viento bastante frío.",
  "ropa": [
-  "Chaqueta cortavientos con capucha",
-  "Sudadera",
+  "Abrigo cortavientos",
+  "Sudadera con capucha",
   "Camiseta de manga larga",
   "Pantalón largo",
-  "Zapatillas cerradas",
-  "Paraguas"
+  "Zapatillas cerradas"
  ],
- "consejo": "Aprovechad para jugar en el parque a primera hora de la tarde y volved a casa antes de las siete para evitar el viento fuerte y la lluvia."
+ "consejo": "Aprovechad para salir al parque a las cuatro, pero llevadle una buena chaqueta cortavientos porque a partir de las cinco el viento y la bajada de temperatura harán que se sienta mucho más frío."
 }
