@@ -1,15 +1,16 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "tanda": "tarde",
  "sinCole": true,
- "generado": "2026-12-22T15:49:14.495Z",
- "resumen": "La tarde se mantendrá sin lluvia y despejada, pero a partir de las cinco las temperaturas bajarán bruscamente y soplara un viento bastante frío.",
+ "generado": "2026-12-23T16:30:39.580Z",
+ "resumen": "La tarde estará tranquila y sin lluvia con viento flojo, pero la sensación térmica bajará rápidamente al anochecer.",
  "ropa": [
-  "Abrigo cortavientos",
-  "Sudadera con capucha",
+  "Abrigo",
   "Camiseta de manga larga",
-  "Pantalón largo",
+  "Pantalones largos",
+  "Gorro",
+  "Bufanda",
   "Zapatillas cerradas"
  ],
- "consejo": "Aprovechad para salir al parque a las cuatro, pero llevadle una buena chaqueta cortavientos porque a partir de las cinco el viento y la bajada de temperatura harán que se sienta mucho más frío."
+ "consejo": "Es buen momento para salir a jugar un rato al parque, pero abrígalo bien porque refrescará bastante en cuanto empiece a oscurecer."
 }
