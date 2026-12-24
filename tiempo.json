@@ -1,16 +1,15 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "tanda": "tarde",
  "sinCole": true,
- "generado": "2026-12-23T16:30:39.580Z",
- "resumen": "La tarde estará tranquila y sin lluvia con viento flojo, pero la sensación térmica bajará rápidamente al anochecer.",
+ "generado": "2026-12-24T16:26:10.839Z",
+ "resumen": "Tarde soleada y agradable sin lluvia, aunque las temperaturas y la sensación térmica caerán notablemente al llegar la noche.",
  "ropa": [
-  "Abrigo",
+  "Chaqueta",
+  "Sudadera",
   "Camiseta de manga larga",
   "Pantalones largos",
-  "Gorro",
-  "Bufanda",
   "Zapatillas cerradas"
  ],
- "consejo": "Es buen momento para salir a jugar un rato al parque, pero abrígalo bien porque refrescará bastante en cuanto empiece a oscurecer."
+ "consejo": "Aprovechad para disfrutar del parque mientras haya sol, pero llevadle una chaqueta a mano porque en cuanto empiece a anochecer refrescará rápido."
 }
