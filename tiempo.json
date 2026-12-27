@@ -1,15 +1,15 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-27",
  "tanda": "tarde",
  "sinCole": true,
- "generado": "2026-12-26T15:18:07.486Z",
- "resumen": "Tarde despejada y de ambiente muy suave que irá refrescando gradualmente hacia la noche, sin lluvia y con viento flojo.",
+ "generado": "2026-12-27T16:39:31.360Z",
+ "resumen": "Tarde nublada y tranquila sin probabilidad de lluvia, con viento flojo y temperaturas suaves que bajarán notablemente al caer la noche hacia los 10°C.",
  "ropa": [
-  "Camiseta de manga larga",
-  "Sudadera",
   "Chaqueta de entretiempo",
-  "Pantalón largo",
+  "Sudadera",
+  "Camiseta de manga larga",
+  "Pantalones largos",
   "Zapatillas cerradas"
  ],
- "consejo": "Aprovechad para jugar en el parque esta tarde, pero llevadle una chaqueta a mano porque la temperatura bajará rápidamente al anochecer."
+ "consejo": "Aprovechad para jugar en el parque esta tarde sin preocuparos por la lluvia, pero ten a mano la chaqueta porque al anochecer refrescará bastante al volver a casa."
 }
