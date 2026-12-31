@@ -1,15 +1,15 @@
 {
- "fecha": "2026-12-27",
- "tanda": "tarde",
+ "fecha": "2026-12-31",
+ "tanda": "manana",
  "sinCole": true,
- "generado": "2026-12-27T16:39:31.360Z",
- "resumen": "Tarde nublada y tranquila sin probabilidad de lluvia, con viento flojo y temperaturas suaves que bajarán notablemente al caer la noche hacia los 10°C.",
+ "generado": "2026-12-31T07:21:27.800Z",
+ "resumen": "Día soleado y sin lluvia, pero fresco y con viento moderado que mantendrá la sensación térmica entre los 7 y los 11 grados.",
  "ropa": [
-  "Chaqueta de entretiempo",
-  "Sudadera",
   "Camiseta de manga larga",
-  "Pantalones largos",
+  "Sudadera o jersey",
+  "Chaqueta cortavientos",
+  "Pantalón largo",
   "Zapatillas cerradas"
  ],
- "consejo": "Aprovechad para jugar en el parque esta tarde sin preocuparos por la lluvia, pero ten a mano la chaqueta porque al anochecer refrescará bastante al volver a casa."
+ "consejo": "Vístelo por capas para que corra cómodo en el parque por la mañana y no le quites la chaqueta por la tarde, ya que el viento refrescará bastante al caer el sol."
 }
