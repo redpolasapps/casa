@@ -1,15 +1,15 @@
 {
  "fecha": "2026-12-31",
- "tanda": "manana",
+ "tanda": "tarde",
  "sinCole": true,
- "generado": "2026-12-31T07:21:27.800Z",
- "resumen": "Día soleado y sin lluvia, pero fresco y con viento moderado que mantendrá la sensación térmica entre los 7 y los 11 grados.",
+ "generado": "2026-12-31T15:44:31.383Z",
+ "resumen": "Tarde de cielo despejado sin lluvia pero con viento y rachas de hasta 40 km/h, con una sensación térmica fresca que bajará notablemente al anochecer.",
  "ropa": [
-  "Camiseta de manga larga",
-  "Sudadera o jersey",
-  "Chaqueta cortavientos",
+  "Chaqueta cortavientos con capucha",
+  "Sudadera cálida",
   "Pantalón largo",
+  "Gorro de punto",
   "Zapatillas cerradas"
  ],
- "consejo": "Vístelo por capas para que corra cómodo en el parque por la mañana y no le quites la chaqueta por la tarde, ya que el viento refrescará bastante al caer el sol."
+ "consejo": "Aprovechad para ir al parque a media tarde llevando un buen cortavientos y abrigadle más al anochecer cuando baje la temperatura."
 }
