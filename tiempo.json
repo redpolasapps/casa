@@ -1,15 +1,15 @@
 {
- "fecha": "2026-12-31",
- "tanda": "tarde",
+ "fecha": "2027-01-02",
+ "tanda": "manana",
  "sinCole": true,
- "generado": "2026-12-31T15:44:31.383Z",
- "resumen": "Tarde de cielo despejado sin lluvia pero con viento y rachas de hasta 40 km/h, con una sensación térmica fresca que bajará notablemente al anochecer.",
+ "generado": "2027-01-02T05:55:45.340Z",
+ "resumen": "Día seco y con sol por la tarde, pero muy ventoso con rachas superiores a 60 km/h que harán que la sensación térmica sea bastante más fresca.",
  "ropa": [
   "Chaqueta cortavientos con capucha",
-  "Sudadera cálida",
+  "Sudadera",
+  "Camiseta de manga larga",
   "Pantalón largo",
-  "Gorro de punto",
   "Zapatillas cerradas"
  ],
- "consejo": "Aprovechad para ir al parque a media tarde llevando un buen cortavientos y abrigadle más al anochecer cuando baje la temperatura."
+ "consejo": "Vístelo por capas con un buen cortavientos para protegerlo del viento fuerte en el parque y abrígalo bien hacia el final de la tarde cuando caiga el sol."
 }
